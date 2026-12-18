@@ -28,6 +28,9 @@ extern "C" {
 static const effect_uuid_t EFFECT_UIID_DOWNMIX_ = EFFECT_UIID_DOWNMIX__;
 const effect_uuid_t * const EFFECT_UIID_DOWNMIX = &EFFECT_UIID_DOWNMIX_;
 
+/* AOSP software downmixer, shared by the HIDL and AIDL implementations. */
+static const effect_uuid_t EFFECT_IMPL_UUID_DOWNMIX = {
+        0x93f04452, 0xe4fe, 0x41cc, 0x91f9, {0xe4, 0x75, 0xb6, 0xd1, 0xd6, 0x9f}};
 
 /* enumerated parameter settings for downmix effect */
 typedef enum {
